@@ -1,0 +1,27 @@
+User
+  |
+  v
+FastAPI API
+  |
+  |-- Upload Document
+  |     |
+  |     v
+  |  Background Job
+  |     |
+  |  Chunking
+  |     |
+  |  Embeddings
+  |     |
+  |  FAISS Vector Store
+  |
+  |-- Ask Question
+        |
+     Query Embedding
+        |
+     Similarity Search
+        |
+     Retrieved Chunks
+        |
+     LLM (GPT)
+        |
+     Answer
